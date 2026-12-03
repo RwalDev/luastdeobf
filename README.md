@@ -2,7 +2,7 @@
 
 **Version: 0.67**  
 **By RwalDev @_rwal / @Rwal**  
-**Status: Currently in testing...**  
+**Status: 🟡 Currently in testing...**  
 
 Obfuscate: <https://luast.clv.cloud/>
 
