@@ -1,6 +1,6 @@
 # Luast v1.1.3 Deobfuscator
 
-**Version: 0.67**  
+**Version: 0.68**  
 **By RwalDev @_rwal / @Rwal**  
 **Status: 🟡 Currently in testing...**  
 
